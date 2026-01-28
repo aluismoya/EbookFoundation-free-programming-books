@@ -147,9 +147,10 @@
 ### Python
 
 * [Programmiereinführung mit Python](http://opentechschool.github.io/python-beginners/de/)
+* [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/) - Al Sweigart
 
 
-### Ruby on Rails
+### Ruby on R0ails
 
 * [Praxiswissen Ruby](http://www.oreilly.de/german/freebooks/rubybasger/pdf_rubybasger.pdf) (PDF)
 * [Praxiswissen Ruby On Rails](http://examples.oreilly.de/openbooks/pdf_rubyonrailsbasger.pdf) (PDF)
