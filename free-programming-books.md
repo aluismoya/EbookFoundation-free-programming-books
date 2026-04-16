@@ -1924,6 +1924,7 @@ For resources on Angular, Backbone, D3, Dojo, Ember, Express, jQuery, Knockout, 
 * [Effective Django](http://www.effectivedjango.com) (1.5)
 * [How to Tango With Django](http://www.tangowithdjango.com/book17/) (1.7)
 * [Test-Driven Web Development with Python](http://www.obeythetestinggoat.com/pages/book.html#toc) (1.8)
+* [Django for Beginners](https://djangoforbeginners.com/) - William S. Vincent
 
 
 #### Flask
@@ -1931,6 +1932,7 @@ For resources on Angular, Backbone, D3, Dojo, Ember, Express, jQuery, Knockout, 
 * [Explore Flask](https://exploreflask.com) - Robert Picard
 * [Flask Microframework](http://flask.pocoo.org/docs/0.10/tutorial/)
 * [The Flask Mega-Tutorial](http://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world) - Miguel Grinberg (0.9)
+* [Flask Web Development](https://exploreflask.com/) - Miguel Grinberg
 
 
 #### Kivy
